@@ -1,0 +1,4 @@
+node_modules/
+.offcut-*/
+*.log
+.DS_Store
